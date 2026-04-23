@@ -35,10 +35,10 @@ I build production-grade AI pipelines — from training custom vision models to 
 
 ## 🔬 Notable Projects
 
-**⚖️ AI-Powered Legal Assistant** · [Live Demo](https://github.com/Rkgorai)
+**⚖️ AI-Powered Legal Assistant** · [Live Demo](https://bharat-law-gpt.streamlit.app/)
 Multimodal RAG pipeline with Hybrid Retrieval (FAISS + BM25) for complex legal corpora. Includes a real-time Voice-to-Voice agent using quantized Faster-Whisper — achieving sub-second latency and 40% faster reload time.
 
-**📋 Assessment Recommendation Engine** · [Live Demo](https://github.com/Rkgorai)
+**📋 Assessment Recommendation Engine** · [Live Demo](https://assessment-recommendation.streamlit.app/)
 Multi-stage RAG system (Routing → Reranking) for automated JD-to-assessment mapping. Achieved **88% Recall@10** with ChromaDB + Scrapy ingestion pipeline and metadata-aware FastAPI querying.
 
 ---
